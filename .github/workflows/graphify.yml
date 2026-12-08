@@ -57,4 +57,4 @@ jobs:
           git add -A graphify-out
           git diff --cached --quiet && { echo "Değişiklik yok."; exit 0; }
           git commit -qm "graphify: haritayı güncelle [skip ci]"
-          for i in 1 2 3; do git pull -q --rebase origin main && git push -q origin HEAD:main && break; sleep 5; done
+          for i in 1 2 3; do git pull -q --rebase origin "$GITHUB_REF_NAME" && git push -q origin "HEAD:$GITHUB_REF_NAME" && break; sleep 5; done
