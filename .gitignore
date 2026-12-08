@@ -104,3 +104,6 @@ venv/
 
 # Local Wan / diffusers GPU environment
 .venv-wan/
+
+# graphify önbelleği (Actions cache içinde tutulur)
+graphify-out/cache/
